@@ -1,0 +1,72 @@
+# Crypto Betting App (TRX)
+
+A full-stack cryptocurrency betting platform built using the **MERN stack**, featuring secure authentication, TRX balance management, and a real-time coin-flip betting game.
+
+---
+
+## 🚀 Features
+
+- User authentication (Login & Signup)
+- Secure JWT-based session handling
+- TRX balance management (Deposit & Withdraw)
+- Real-time betting game (Head / Tail)
+- Modern dashboard UI
+- Component-based React architecture
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React (Vite)
+- CSS (Custom dark UI)
+- Axios
+- Socket.IO (real-time updates)
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- JWT Authentication
+
+---
+
+## 📂 Project Structure
+```
+crypto-betting-app-trx/
+│
+├── client/ # React frontend
+│ ├── components/
+│ ├── pages/
+│ └── assets/
+│
+├── server/ # Node.js backend
+│ ├── routes/
+│ ├── models/
+│ └── controllers/
+│
+└── README.md
+```
+
+---
+
+## ▶️ How to Run the Project
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/your-username/crypto-betting-app-trx.git
+cd crypto-betting-app-trx
+```
+### 1. Install dependencies
+**Client**
+```bash
+cd client
+npm install
+npm run dev
+```
+**Server**
+```bash
+cd server
+npm install
+npm start
+```
