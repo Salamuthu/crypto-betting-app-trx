@@ -70,3 +70,7 @@ cd server
 npm install
 npm start
 ```
+## ⚠️ Disclaimer
+This project is for educational and portfolio purposes only.
+It does NOT involve real cryptocurrency transactions or real gambling.
+
