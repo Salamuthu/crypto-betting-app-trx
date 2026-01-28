@@ -70,6 +70,13 @@ cd server
 npm install
 npm start
 ```
+## 📸 Screenshots
+
+![Signup](screenshots/signup.png)
+![Login](screenshots/login.png)
+![Dashboard](screenshots/dashboard.png)
+
+
 ## ⚠️ Disclaimer
 This project is for educational and portfolio purposes only.
 It does NOT involve real cryptocurrency transactions or real gambling.
