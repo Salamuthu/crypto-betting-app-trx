@@ -1,0 +1,170 @@
+/* Main container */
+.play-game-container {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 25px;
+    background: linear-gradient(145deg, #111827, #1f2933);
+    border-radius: 16px;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+/* Title */
+.play-game-container h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #38bdf8;
+}
+
+/* Balance */
+.trx-balance {
+    background: #020617;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Bet choice */
+.bet-choice {
+    margin-bottom: 20px;
+}
+
+.bet-choice label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.bet-choice button {
+    padding: 10px 20px;
+    margin: 0 8px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    background: #334155;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.bet-choice button:hover {
+    background: #475569;
+}
+
+.bet-choice .selected {
+    background: #22c55e;
+    box-shadow: 0 0 12px rgba(34, 197, 94, 0.6);
+}
+
+/* Bet amount */
+.bet-amount {
+    margin-bottom: 20px;
+}
+
+.bet-amount label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.bet-amount input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: #020617;
+    color: #ffffff;
+}
+
+/* Place bet button */
+.place-bet-button {
+    width: 100%;
+    padding: 12px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 12px;
+    color: #020617;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.place-bet-button:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* Messages */
+.message {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.win-message {
+    background: rgba(34, 197, 94, 0.2);
+    color: #22c55e;
+}
+
+.lost-message {
+    background: rgba(239, 68, 68, 0.2);
+    color: #ef4444;
+}
+
+/* Selected bet */
+.selected-bet {
+    margin-top: 15px;
+    padding: 12px;
+    background: #020617;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* Winning bet section */
+.winning-bet {
+    margin-top: 25px;
+    padding: 15px;
+    background: linear-gradient(145deg, #020617, #111827);
+    border-radius: 14px;
+}
+
+.winning-bet h3 {
+    margin-bottom: 10px;
+    color: #facc15;
+}
+
+/* Pulse animation */
+.pulse-effect {
+    font-size: 22px;
+    font-weight: bold;
+    animation: pulse 1.2s infinite;
+    color: #facc15;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        text-shadow: 0 0 5px rgba(250, 204, 21, 0.4);
+    }
+    50% {
+        transform: scale(1.1);
+        text-shadow: 0 0 20px rgba(250, 204, 21, 0.9);
+    }
+    100% {
+        transform: scale(1);
+        text-shadow: 0 0 5px rgba(250, 204, 21, 0.4);
+    }
+}
+
+/* Countdown text */
+.winning-bet p:last-child {
+    margin-top: 8px;
+    font-size: 14px;
+    opacity: 0.85;
+}

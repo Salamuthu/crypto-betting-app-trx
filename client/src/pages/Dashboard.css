@@ -1,0 +1,82 @@
+/* Root layout */
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+    background: radial-gradient(circle at top, #111827, #020617);
+    color: #e5e7eb;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    background: linear-gradient(180deg, #020617, #020617);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Main content area */
+.dashboard-content {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+
+    /* subtle background texture */
+    background-image:
+            radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+/* Content wrapper (IMPORTANT) */
+.dashboard-panel {
+    width: 100%;
+    max-width: 520px;
+    margin-top: 40px;
+    padding: 30px;
+
+    background: rgba(2, 6, 23, 0.85);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+
+    box-shadow:
+            0 0 0 1px rgba(255, 255, 255, 0.06),
+            0 30px 60px rgba(0, 0, 0, 0.6);
+
+    animation: fadeIn 0.4s ease;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .dashboard-panel {
+        max-width: 100%;
+        margin-top: 20px;
+    }
+}

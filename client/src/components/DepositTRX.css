@@ -1,0 +1,57 @@
+/* Container for the deposit section */
+.deposit-trx-container {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    padding: 30px;
+    max-width: 500px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(88, 166, 255, 0.2);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Heading */
+.deposit-trx-container h2 {
+    color: #58a6ff;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Label above address */
+.deposit-trx-container p {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+/* TRC20 address display box */
+.trc20-address {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    padding: 12px;
+    border-radius: 8px;
+    font-family: monospace;
+    word-break: break-all;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #58a6ff;
+}
+/* Update balance button */
+.update-balance-btn {
+    background-color: #238636;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    margin: 0 auto;
+}
+.update-balance-btn:hover {
+    background-color: #2ea043;
+}
+/* Message after checking balance */
+.balance-message {
+    margin-top: 20px;
+    font-size: 15px;
+    text-align: center;
+    color: #d2a8ff;
+}
