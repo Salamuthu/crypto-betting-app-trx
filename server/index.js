@@ -23,7 +23,7 @@ const SECRET_KEY = "your_secret_key"
 let remainingTime = 120;
 let winningBet = null;
 
-uri = "mongodb+srv://praveenjayathilake22_db_user:UHWcGqfHKKik3k7C@cluster0.aawosrk.mongodb.net/?appName=Cluster0"
+uri = "add_your_mongodb_connection_string"
 mongoose.connect(uri).then(() => {
     console.log('connected to mongodb')
 }).catch((err) => {
